@@ -1,11 +1,412 @@
+
 <!DOCTYPE html>
-<HTML>
-<HEAD>
-  <TITLE>Bengkel Maju Jaya</TITLE>
-</HEAD>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bengkel Maju Jaya</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            color: #263238;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #172536;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #ff9f1c;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #ff9f1c;
+        }
+
+        .hero {
+            background: #24384d;
+            color: white;
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            margin-bottom: 25px;
+        }
+
+        .hero a {
+            display: inline-block;
+            background: #ff9f1c;
+            color: #172536;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 55px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .section-title h2 {
+            color: #172536;
+            font-size: 28px;
+        }
+
+        .section-title p {
+            color: #697586;
+        }
+
+        .info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .info-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        .info-card h3 {
+            color: #e8890c;
+            margin-bottom: 10px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        .service-card .icon {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .service-card h3 {
+            margin-bottom: 8px;
+            color: #172536;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background: #172536;
+            color: white;
+            padding: 15px;
+            text-align: left;
+        }
+
+        td {
+            padding: 14px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        tr:hover {
+            background: #fff7eb;
+        }
+
+        .about {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+        }
+
+        .contact {
+            background: #24384d;
+            color: white;
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: #ff9f1c;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: #172536;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+
 <body>
-  <h1>BENGKEL MAJU JAYA</h1>
-  JL. CONTOH 1 JAKARTA
-  LAYANAN SERVIS RINGAN SERVIS BERAT LAYANAN GANTI OLI
+
+    <!-- HEADER -->
+
+    <header>
+        <h2>BENGKEL MAJU JAYA</h2>
+
+        <nav>
+            <a href="#beranda">Beranda</a>
+            <a href="#layanan">Layanan</a>
+            <a href="#harga">Harga</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+
+    <div class="hero" id="beranda">
+        <h1>Solusi Terbaik Kendaraan Anda</h1>
+
+        <p>
+            Servis kendaraan mudah, nyaman,
+            dan terpercaya bersama Bengkel Maju Jaya.
+        </p>
+
+        <a href="#layanan">Lihat Layanan Kami</a>
+    </div>
+
+    <!-- INFORMATION -->
+
+    <section>
+        <div class="info">
+
+            <div class="info-card">
+                <h3>Alamat</h3>
+                <p>Jl. Contoh Alamat No. 1, Jakarta Barat, Indonesia</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Jam Operasional</h3>
+                <p>Senin - Sabtu</p>
+                <p>08.00 - 17.00 WIB</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Pelayanan</h3>
+                <p>Servis motor dan perawatan kendaraan.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+
+    <section id="layanan">
+
+        <div class="section-title">
+            <h2>Layanan Kami</h2>
+            <p>Berbagai kebutuhan perawatan kendaraan Anda.</p>
+        </div>
+
+        <div class="services">
+
+            <div class="service-card">
+                <div class="icon">🔧</div>
+                <h3>Servis Ringan</h3>
+                <p>Pemeriksaan dan perawatan kendaraan secara berkala.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">⚙️</div>
+                <h3>Servis Berat</h3>
+                <p>Perbaikan komponen dan pemeriksaan mesin.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">🛢️</div>
+                <h3>Ganti Oli</h3>
+                <p>Penggantian oli mesin untuk menjaga performa kendaraan.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">🛠️</div>
+                <h3>Perbaikan Mesin</h3>
+                <p>Penanganan masalah mesin dan komponen kendaraan.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRICE LIST -->
+
+    <section id="harga">
+
+        <div class="section-title">
+            <h2>Daftar Harga Layanan</h2>
+            <p>Harga contoh untuk latihan website.</p>
+        </div>
+
+        <div class="table-container">
+
+            <table>
+
+                <tr>
+                    <th>No</th>
+                    <th>Nama Layanan</th>
+                    <th>Keterangan</th>
+                    <th>Harga</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Servis Ringan</td>
+                    <td>Pemeriksaan rutin</td>
+                    <td>Rp100.000</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Servis Berat</td>
+                    <td>Perbaikan mesin</td>
+                    <td>Rp350.000</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Ganti Oli</td>
+                    <td>Jasa penggantian oli</td>
+                    <td>Rp75.000</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Perawatan Kendaraan</td>
+                    <td>Pemeriksaan berkala</td>
+                    <td>Rp150.000</td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>Perbaikan Mesin</td>
+                    <td>Jasa perbaikan mesin</td>
+                    <td>Rp250.000</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="tentang">
+
+        <div class="section-title">
+            <h2>Tentang Kami</h2>
+        </div>
+
+        <div class="about">
+            <h3>Bengkel Maju Jaya</h3>
+
+            <p>
+                Bengkel Maju Jaya merupakan bengkel kendaraan
+                yang menyediakan berbagai layanan perawatan
+                dan perbaikan kendaraan.
+            </p>
+
+            <p>
+                Kami mengutamakan pelayanan yang ramah,
+                pekerjaan yang teliti, dan kenyamanan pelanggan.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="contact" id="kontak">
+
+        <h2>Hubungi Kami</h2>
+
+        <p>Bengkel Maju Jaya</p>
+        <p>Alamat: Jl. Contoh Alamat No. 1, Jakarta Barat</p>
+        <p>Telepon: 08XX-XXXX-XXXX</p>
+        <p>Email: bengkelmajujaya@example.com</p>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>
+            &copy; 2026 Bengkel Maju Jaya.
+            All Rights Reserved.
+        </p>
+    </footer>
+
 </body>
 </html>
